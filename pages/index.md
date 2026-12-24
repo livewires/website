@@ -13,7 +13,7 @@ og_description: "Start your summer with a week learning about Jesus and technolo
 Spend a week building tech, making friends and exploring life's big questions
 
 * For ages 12 to 17
-* 8th - 15th August 2026
+* 8th - 15th August 2027
 * Surrey, UK
 
 <a class="cta" href="https://events.scriptureunion.org.uk/event.php?id=1289" target="blank" rel="noopener" id="book-now">Book now!</a>
