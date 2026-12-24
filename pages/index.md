@@ -14,7 +14,7 @@ Spend a week building tech, making friends and exploring life's big questions
 
 * For ages 12 to 17
 * 9th - 16th August 2026
-* Salisbury, UK
+* Surrey, UK
 
 <a class="cta" href="https://events.scriptureunion.org.uk/event.php?id=1225" target="blank" rel="noopener" id="book-now">Book now!</a>
 
@@ -101,13 +101,13 @@ We'll teach you everything you need, and you'll come away with something cool to
 
 # Where is it?
 
-LiveWires takes place at a boarding school in Salisbury, where we turn classrooms, workshops and dorms into a temporary home for a week of building projects, making friends and exploring faith together.
+LiveWires takes place at a boarding school near Guildford in Surrey, where we turn classrooms, workshops and dorms into a temporary home for a week of building projects, making friends and exploring faith together.
 
 Young people sleep in dorms, usually with 4 to 6 people per room, and all activities are run by our trained volunteer team. Friends are made quickly and can last long after the camp is over.
 
 Technical activities happen in classrooms and workshop spaces throughout the site, while larger events take place in the school hall and dining hall. There’s also plenty of space to relax, play games, chat with friends or escape from debugging for a while.
 
-The site is easy to reach by car, and we can also arrange collection from Salisbury train or coach stations. Arrival time is late afternoon, but if you get there early Salisbury city centre has plenty to explore.
+The site is easy to reach by car, and we can also arrange collection from Guildford train or coach stations. Arrival time is late afternoon, but if you get there early Guildford town centre has plenty to explore.
 
 # Meet the team
 
